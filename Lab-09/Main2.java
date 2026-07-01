@@ -31,9 +31,9 @@ class BankAccount {
 public class Main2 {
     public static void main(String[] args) {
         BankAccount b = new BankAccount();
-        b.setAccountHolder("Mohammed Arif");
-        b.setAccountNumber("ACC12345");
-        b.setBalance(10000.75);
+        b.setAccountHolder("Tanjid islam Sifat");
+        b.setAccountNumber("E253023");
+        b.setBalance(100);
 
         System.out.println(b.getAccountHolder());
         System.out.println(b.getAccountNumber());
