@@ -21,8 +21,8 @@ System.out.println("Bank Name: " + bankName);
 
 public class Main2 {
 public static void main(String[] args) {
-BankAccount account1 = new BankAccount(101, "Arif", 50000);
-BankAccount account2 = new BankAccount(102, "Mainul", 70000);
+BankAccount account1 = new BankAccount(101, "Sifat", 50000);
+BankAccount account2 = new BankAccount(102, "Rahim", 70000);
 account1.displayAccountInfo();
 System.out.println();
 account2.displayAccountInfo();
